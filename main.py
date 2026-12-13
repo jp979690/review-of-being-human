@@ -2,6 +2,7 @@
 
 A single sentence of at most 25 words and 180 characters, closing
 with a star rating, as a disappointed customer would leave it.
+Revised after a first run to keep it one sentence under 25 words.
 """
 
 import os
